@@ -48,6 +48,12 @@ It allows users to manage tasks across **To Do**, **In Progress**, and **Done** 
 %AppData%\TaskFlow\board.json
 
 
+
+<img width="1919" height="1010" alt="Screenshot 2025-12-22 105811" src="https://github.com/user-attachments/assets/5853ca96-8404-4e97-9040-641e44bf1906" />
+
+
+
+
 ---
 
 ## 🚀 Future Enhancements
